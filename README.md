@@ -1,12 +1,5 @@
 # Workflow CA Project
 
-![Node.js](https://img.shields.io/badge/Node.js-14+-green)
-![Vite](https://img.shields.io/badge/Vite-3.x-blue)
-![Playwright](https://img.shields.io/badge/Playwright-E2E-red)
-![Vitest](https://img.shields.io/badge/Vitest-Unit-yellow)
-
----
-
 ## Project Setup
 
 1. **Clone the repository**
