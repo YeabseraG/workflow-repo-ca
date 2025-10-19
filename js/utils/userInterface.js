@@ -1,7 +1,7 @@
-export const isActivePath = (href, currentPath) => {
-  if (href === "/") {
-    return currentPath === "/" || currentPath === "/index.html";
+export const isActivePath = (currentPath, href) => {
+  if (href === '/') {
+    return currentPath === '/' || currentPath === '/index.html'
   } else {
-    return currentPath.includes(href);
+    return currentPath.startsWith(href)
   }
-};
+}
