@@ -94,3 +94,4 @@ npm run test:e2e
 * `.env` file must not be committed. Only `.env.example` is included for reference.
 * End-to-end tests check the login functionality and navigation to venue details.
 * Unit tests cover utility functions and basic app behavior.
+* (the e2e test for navigation only confirms the loading of the venue list because i couldnt find a class for "Venue Items" to click on so i got stuck)
